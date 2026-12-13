@@ -5,5 +5,5 @@
 1.1 何为内存？
 在教科书上通常这么定义内存：内存通常是指计算机的主存储器（不是存储程序文件本身的地方，存储程序文件本身的地方是硬盘，有些人认为内存就是一台设备的整个存储空间，这是错误的），也叫RAM，随机存取存储器，是CPU可以直接访问的临时工作区，用来存放正在运行的程序和数据。
 
-<img width="269" height="246" alt="memory_importance" src="https://github.com/user-attachments/assets/12c1c632-7bc4-4f7e-b79e-9007cf28def8" />
+<img width="269" height="246" alt="memory_importance" src="https://github.com/user-attachments/assets/9b194217-e400-4d25-84b2-01f6a22c1988" />
 
